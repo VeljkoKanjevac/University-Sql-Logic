@@ -1,28 +1,69 @@
 # University Database - SQL Logic & Queries
 
-## 📌 O Projektu
-Ovaj repozitorijum sadrži set SQL upita kreiranih u svrhu **pripreme ispita iz predmeta Baze Podataka** na fakultetu. Fokus projekta je na rešavanju realnih scenarija u akademskom okruženju, kao što su evidencija studenata, polaganje ispita, praćenje ocena i administracija profesora.
+## 📌 About the Project
 
-## 🚀 Tehnologije
-* **SQL Server (T-SQL)** - primarni jezik korišćen za pisanje upita.
-* **Relaciona baza podataka** sa više povezanih tabela (`student`, `predmet`, `zapisnik`, `ispitni_rok`, `profesor`).
+This repository contains a collection of SQL queries developed 
+as part of the preparation for a university Database Systems exam.
 
-## 📊 Pokriveni SQL koncepti
-Kroz ovaj projekt su implementirani sledeći koncepti:
-- **Kompleksni JOIN-ovi:** Povezivanje više tabela (studenti, ispiti, predmeti, rokovi).
-- **Agregacije i filtriranje:** Filtriranje po uslovima (ocena > 5, specifične školske godine).
-- **Set Operatori:** Korišćenje `INTERSECT` i `EXCEPT` za upoređivanje rezultata između različitih grupa studenata.
-- **Uslovna logika:** Primena `CASE` operatora za vizuelni prikaz statusa položenog ispita.
-- **DML Operacije:** Ažuriranje podataka u bazi (`UPDATE`).
-- **String Manipulacija:** Formatiranje indeksa studenata pomoću `CONCAT`, `CAST` i `SUBSTRING` funkcija.
+The project focuses on solving real-world scenarios within 
+an academic environment, including student records, exam 
+management, grade tracking, and faculty administration.
 
-## 📝 Primeri zadataka u repozitorijumu
-Neki od rešenih problema uključuju:
-1. Prikaz studenata koji su položili ispite u određenom roku (npr. Februar 2018/19).
-2. Pronalaženje zajedničkih predmeta koje su odabrali studenti sa različitih smerova/godina (`INTERSECT`).
-3. Kreiranje logike za status "Položeno/Nije položeno" na osnovu ocene.
-4. Pronalaženje razlike (skupovna razlika) položenih predmeta između dva studenta (`EXCEPT`).
+## 🚀 Technologies
 
-## 🛠️ Kako koristiti
-1. Prvo pokrenite `university-schema.sql` (ako je dostupan) da biste kreirali strukturu baze.
-2. Pokrenite `university-queries.sql` da biste testirali logiku upita nad podacima.
+- **Microsoft SQL Server (T-SQL)** – the primary language 
+  used for writing SQL queries.
+- **Relational Database** – consisting of multiple interconnected 
+  tables (`student`, `predmet`, `zapisnik`, `ispitni_rok`, 
+  `profesor`).
+
+## 📊 SQL Concepts Covered
+
+The following SQL concepts are demonstrated throughout 
+the project:
+
+- **Complex JOIN Operations:** Combining data from multiple 
+  related tables, including students, exams, courses, 
+  and examination periods.
+- **Aggregation and Filtering:** Retrieving and analyzing 
+  data based on specific conditions, such as grades above 5 
+  and selected academic years.
+- **Set Operators:** Using `INTERSECT` and `EXCEPT` to 
+  compare results between different groups of students.
+- **Conditional Logic:** Applying the `CASE` expression 
+  to display examination status based on student grades.
+- **DML Operations:** Updating existing database records 
+  using `UPDATE` statements.
+- **String Manipulation:** Formatting student identification 
+  numbers using `CONCAT`, `CAST`, and `SUBSTRING` functions.
+
+## 📝 Example Queries and Business Logic
+
+Some of the problems solved within this repository include:
+
+1. Retrieving students who passed exams during a specific 
+   examination period (e.g., February 2018/19).
+2. Identifying common courses selected by students from 
+   different study programs or academic years using `INTERSECT`.
+3. Implementing "Passed/Failed" status logic based on 
+   examination grades.
+4. Identifying differences between courses passed by 
+   two students using `EXCEPT`.
+
+## 🛠️ How to Use
+
+1. Execute `university-schema.sql` (if available) to create 
+   the database structure and establish table relationships.
+2. Execute `university-queries.sql` to test the implemented 
+   SQL queries against the database.
+
+## 🎓 Project Purpose
+
+This project was developed for educational purposes to 
+demonstrate practical knowledge of relational databases, 
+complex SQL queries, data analysis, and business logic 
+within an academic information system.
+
+The repository showcases the ability to retrieve, filter, 
+compare, and transform structured data using SQL to solve 
+real-world problems and support data reporting.
